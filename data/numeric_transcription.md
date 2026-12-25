@@ -28,7 +28,7 @@ Notation: `[a|b]` = uncertain digit, my preferred reading first.
     545457II7II62
     6II865645I922
     6547I98II3367
-    II5678537I133
+    II5678537II33
     -------------
     7898765II54576568
     76II989658II328[4|8]4      (the 8 before it is underlined)
