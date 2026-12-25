@@ -41,7 +41,7 @@ Notation: `[a|b]` = uncertain digit, my preferred reading first.
     354678965432I
     87II453792388
     654396II767II
-    5I65433[3|8]67I7II
+    5I6543[3|8]67I7II
     I876543456567
     989[8|3]7873I6II3
     547652II8II865[4]          (last digit hidden under a handwritten X)
