@@ -1,0 +1,27 @@
+Recovery of known German plaintexts (solved = at least 95 % of letters correct)
+  mono            20/ 20   lowest accuracy 0.995   lowest score -4.370
+  vig            387/400   lowest accuracy 0.802   lowest score -5.579
+  vig+pol        400/400   lowest accuracy 1.000   lowest score -4.370
+  beau           387/400   lowest accuracy 0.802   lowest score -5.579
+  beau+pol       400/400   lowest accuracy 1.000   lowest score -4.370
+  autokey        388/400   lowest accuracy 0.812   lowest score -5.754
+  autokey+pol    400/400   lowest accuracy 1.000   lowest score -4.370
+  linereset       17/ 20   lowest accuracy 0.882   lowest score -4.985
+  linereset+pol   20/ 20   lowest accuracy 0.997   lowest score -4.367
+  col            160/160   lowest accuracy 0.998   lowest score -4.370
+
+Best scores on the cryptogram (mean log10 quadgram probability)
+                 block order interleaved  reversed   8 shuffles
+  raw                 -7.585      -7.568    -7.438   -7.766 .. -7.649
+  vig                 -7.396      -7.459    -7.503   -7.538 .. -7.413
+  vig+pol             -7.078      -7.021    -7.073   -7.141 .. -7.022
+  beau                -7.398      -7.451    -7.469   -7.471 .. -7.425
+  beau+pol            -7.000      -7.007    -7.078   -7.135 .. -6.986
+  autokey             -7.504      -7.504    -7.464   -7.582 .. -7.436
+  autokey+pol         -7.156      -7.076    -7.167   -7.198 .. -7.039
+  linereset           -7.460           -         -   -7.639 .. -7.477
+  linereset+pol       -7.030           -         -   -7.218 .. -7.117
+  lineresetB          -7.554           -         -   -7.589 .. -7.439
+  lineresetB+pol      -7.118           -         -   -7.239 .. -7.069
+  mono                -6.283      -6.263    -6.312   -6.748 .. -6.696
+  col                 -7.220      -7.220    -7.241   -7.253 .. -7.180
