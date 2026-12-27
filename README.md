@@ -31,9 +31,9 @@ Possible purposes include filler, a decoy, a typing exercise, or carelessly type
   2–3 at 3.68 bits per letter. A letter-bigram model trained on the same data needs 4.11, and frequencies alone
   need 4.55. See *Held-out block test* below.
 - **No simple periodicity.** Mean column IC shows no excess for periods 2–17 in either reading order (calibrated
-  p ≈ 0.22 block-wise, ≈ 0.10 interleaved). This rules out only simple periodic keys of up to 17 letters in these
-  reading orders. It does not rule out autokey or running keys, keys that reset every line, or a prior
-  transposition.
+  p ≈ 0.22 block-wise, ≈ 0.10 interleaved). This test alone rules out only simple periodic keys of up to 17 letters
+  in these reading orders. The *Positive control* below also covers standard-alphabet autokey and a key restarted on
+  every line. Running keys and combinations with a transposition remain open.
 - **Line ends are special.** 54 % of steps within lines land on adjacent keys, but only 6 of 33 transitions across
   line ends do. Sliding the line-end positions along the continuous text, only 3 of 575 offsets give so few
   (fraction 0.005, or 0.018 without the final group). This links the pattern to the typed lines. That each line is
@@ -65,6 +65,19 @@ the six neighbour directions, and a jump.
   sequences typed again and again, not language-like structure.
 - Block 1 is less regular than blocks 2–3 (adjacency 46 % vs 57 %), which partly explains the under-prediction.
 
+## Positive control on enciphered German
+
+To check that the negative results mean something, 20 German passages of 575 letters were enciphered with random keys
+and solved, and the same solvers were then run on the cryptogram ([control/2026-12-27](control/2026-12-27/)).
+
+- **All control texts were recovered:** simple substitution, Vigenère and Beaufort (periods 1–20), plaintext autokey
+  (primers 1–20), a Vigenère key restarted on every line, and columnar transposition (eight widths from 5 to 25).
+- **The cryptogram stays far from German with every method:** −6.3 to −7.2 mean log10 quadgram probability, against
+  −3.8 to −4.4 for correctly solved German.
+- **Scope:** this excludes these systems for ordinary German with the standard alphabet only. Running keys, a different
+  key on each line, ciphertext autokey, mixed alphabets in periodic ciphers, homophonic and combined ciphers, and codes
+  were not tested. The number part is not covered.
+
 ## Limitations and alternative explanations
 
 An [independent audit (29 Oct 2026)](audit/2026-10-29/) reproduced all core numbers and pointed out overstatements in the first
@@ -74,7 +87,8 @@ version of this README. These have been corrected:
 - **A keyboard-designed substitution is possible in principle.** "No substitution can produce this" is too strong.
   A substitution key deliberately designed around the keyboard could place frequent pairs on neighbouring keys.
   No such key and no coherent plaintext are known for this document.
-- **The periodicity tests have limited scope.** They do not exclude Vigenère-type ciphers in general (see above).
+- **The cipher tests have limited scope.** The periodicity tests and the positive control exclude only the systems
+  listed above, not Vigenère-type ciphers in general.
 - **The naive random-walk model does not fit.** It gives about 73 % adjacency and 127 aba patterns against the
   observed 52 % and 31. It is kept in `randomness_tests.py` only for transparency.
 - **The ApEn permutation test was oriented the wrong way.** It has been removed; ApEn is reported descriptively only.
@@ -130,6 +144,7 @@ See `data/numeric_transcription.md`, `analysis/numeric_tests.py` and `results/nu
 | `results/test_results_alt_f.txt` | Output with the alternative readings (`f`) |
 | `analysis/heldout_model.py` | Held-out block test of keyboard models |
 | `results/heldout_model_results.txt` | Its output |
+| `control/2026-12-27/` | Positive control on enciphered German: solvers, inputs, raw output and report |
 | `data/numeric_transcription.md`, `analysis/numeric_tests.py`, `results/numeric_test_results.txt` | Number part |
 | `docs/blog-comment.md`, `docs/blog-comment-numbers.md` | Comments as posted on Schmeh's blog |
 | `docs/blog-comment-followup.md` | Follow-up comment with corrections |
